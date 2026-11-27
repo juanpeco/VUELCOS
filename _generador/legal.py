@@ -20,11 +20,11 @@ def pages():
 <p>En cumplimiento de la Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE), se informa de los datos del titular:</p>
 <ul><li>Titular: {c['nombre']}</li><li>NIF: {c['nif']}</li><li>Domicilio: {c['dir']}</li><li>Correo electrónico: {c['email']}</li><li>Datos de alta o inscripción: {c['reg']}</li></ul>
 <h2>2. Actividad</h2>
-<p>VUELCOS ofrece el diseño y la creación de páginas web para negocios, elaboradas con apoyo de herramientas de inteligencia artificial y revisadas por una persona. Los servicios, sus condiciones y sus precios orientativos se describen en este sitio; el presupuesto final se acuerda por escrito con cada cliente.</p>
+<p>VUELCOS ofrece soluciones digitales sencillas para pequeños negocios: la configuración de formularios de solicitud de presupuesto con aviso y registro ordenado, y, como servicio complementario, la creación de páginas web. Los servicios y sus condiciones se describen en este sitio; el alcance y el precio finales se acuerdan por escrito con cada cliente.</p>
 <h2>3. Condiciones de uso</h2>
 <p>El acceso y la navegación por este sitio son libres y gratuitos. Quien lo use se compromete a hacerlo conforme a la ley, la buena fe y el orden público, y a no dañar ni sobrecargar el sitio o sus servicios.</p>
 <h2>4. Ejemplos por sector y nicho</h2>
-<p>Las páginas de sectores y nichos, así como las tarjetas de ejemplos de la portada, describen planteamientos orientativos de cómo se estructuraría una web para ese tipo de negocio. No son trabajos reales realizados para clientes, y los esquemas e ilustraciones que los acompañan son representaciones orientativas.</p>
+<p>Las páginas de sectores y nichos describen planteamientos orientativos de cómo se estructuraría una web para ese tipo de negocio. No son trabajos reales realizados para clientes, y los esquemas e ilustraciones que los acompañan son representaciones orientativas.</p>
 <h2>5. Propiedad intelectual</h2>
 <p>Los textos, el diseño, las ilustraciones y la marca VUELCOS son de su titular, salvo las fotografías, que se utilizan conforme a las licencias de sus bancos de imágenes. Queda prohibida su reproducción o distribución sin autorización, salvo en los casos permitidos por la ley.</p>
 <h2>6. Responsabilidad</h2>
@@ -36,7 +36,7 @@ def pages():
     priv=f'''<h2>1. Responsable del tratamiento</h2>
 <ul><li>Responsable: {c['nombre']}</li><li>NIF: {c['nif']}</li><li>Domicilio: {c['dir']}</li><li>Correo electrónico: {c['email']}</li></ul>
 <h2>2. Qué datos tratamos y cómo llegan</h2>
-<p>Los datos llegan cuando rellenas el formulario de la portada y pulsas el botón de enviar, o cuando nos escribes por correo. Tratamos solo lo que nos hagas llegar: nombre, correo o teléfono, tipo de negocio y lo que cuentes de tu proyecto. Al enviar el formulario, tu navegador transmite esos datos al servicio de formularios Web3Forms, que nos los entrega por correo electrónico. No usamos esos datos para otra cosa.</p>
+<p>Los datos llegan cuando rellenas el formulario de contacto de la web y pulsas el botón de enviar, o cuando nos escribes por correo. Tratamos solo lo que nos hagas llegar: nombre, correo o teléfono, empresa o actividad y lo que cuentes de tu proyecto. Al enviar el formulario, tu navegador transmite esos datos al servicio de formularios Web3Forms, que nos los entrega por correo electrónico. No usamos esos datos para otra cosa.</p>
 <h2>3. Finalidad y base jurídica</h2>
 <p>Usamos esos datos para responder a tu consulta y, si lo solicitas, preparar un presupuesto. La base es la aplicación de medidas precontractuales a petición tuya (artículo 6.1.b del Reglamento (UE) 2016/679, RGPD). Si llegas a contratar, los trataremos para ejecutar el contrato y cumplir las obligaciones legales (fiscales y contables).</p>
 <h2>4. Conservación</h2>
@@ -45,7 +45,9 @@ def pages():
 <p>No cedemos tus datos a terceros salvo obligación legal. Pueden acceder a ellos los proveedores que nos prestan servicios necesarios, como el servicio de formularios (Web3Forms), el de correo electrónico ({c['correo_prov']}) y el de alojamiento del sitio (Cloudflare). Algunos de estos proveedores pueden tratar datos fuera del Espacio Económico Europeo; en ese caso se exigirán las garantías previstas en el RGPD. [PENDIENTE: confirmar con la documentación de cada proveedor dónde se tratan los datos, cuánto tiempo conserva Web3Forms los envíos y las garantías aplicables]</p>
 <h2>6. Tus derechos</h2>
 <p>Puedes ejercer los derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad escribiendo a {c['email']}. Si consideras que no hemos tratado tus datos correctamente, puedes presentar una reclamación ante la Agencia Española de Protección de Datos (www.aepd.es).</p>
-<h2>7. Datos técnicos del servidor</h2>
+<h2>7. Datos de los clientes de VUELCOS</h2>
+<p>Cuando VUELCOS configura una solución que recoge datos de personas por cuenta de un cliente, puede ser necesario formalizar un contrato de encargado del tratamiento (artículo 28 del RGPD). [PENDIENTE: revisar con el gestor o abogado qué papel corresponde a VUELCOS y qué contrato o cláusulas se usarán]</p>
+<h2>8. Datos técnicos del servidor</h2>
 <p>Como en cualquier sitio web, el servicio de alojamiento puede registrar datos técnicos de la conexión (por ejemplo, la dirección IP) para el funcionamiento y la seguridad del servicio. [PENDIENTE: confirmar qué registra el alojamiento elegido]</p>'''
     cook='''<h2>Qué usamos</h2>
 <p>Este sitio no usa cookies propias ni de terceros, ni guarda información en tu dispositivo mediante almacenamiento local. Tampoco carga analítica, publicidad ni contenidos de otros sitios: las tipografías se sirven desde el propio sitio.</p>

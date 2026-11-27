@@ -1,0 +1,244 @@
+{
+ "pages": {
+  "/aviso-legal/": {
+   "title": "Aviso legal — VUELCOS",
+   "h1": [
+    "Aviso legal"
+   ],
+   "noindex": true
+  },
+  "/como-trabajamos/": {
+   "title": "Cómo trabajamos | VUELCOS",
+   "h1": [
+    "Claridad antes de empezar"
+   ],
+   "noindex": false
+  },
+  "/contacto/": {
+   "title": "Contacto: cuéntanos tu caso | VUELCOS",
+   "h1": [
+    "Cuéntanos tu caso"
+   ],
+   "noindex": false
+  },
+  "/cookies/": {
+   "title": "Política de cookies — VUELCOS",
+   "h1": [
+    "Política de cookies"
+   ],
+   "noindex": true
+  },
+  "/": {
+   "title": "Solicitudes de presupuesto ordenadas y avisadas | VUELCOS",
+   "h1": [
+    "Recibe las solicitudes de presupuesto ordenadas y avisadas, listas para responder"
+   ],
+   "noindex": false
+  },
+  "/nichos/arquitectos/": {
+   "title": "Diseño web para arquitectos y estudios | VUELCOS",
+   "h1": [
+    "Un portfolio que explica por qué ese proyecto, no solo cómo se ve"
+   ],
+   "noindex": false
+  },
+  "/nichos/casas-rurales/": {
+   "title": "Diseño web para casas rurales y alojamientos | VUELCOS",
+   "h1": [
+    "Una casa rural se vende con el entorno y con tu forma de acoger"
+   ],
+   "noindex": false
+  },
+  "/nichos/cerrajeros/": {
+   "title": "Diseño web para cerrajeros | VUELCOS",
+   "h1": [
+    "Una web de cerrajería en la que se pueda confiar a la primera"
+   ],
+   "noindex": false
+  },
+  "/nichos/dentistas/": {
+   "title": "Diseño web para clínicas dentales | VUELCOS",
+   "h1": [
+    "Una clínica dental que quita el miedo antes de la cita"
+   ],
+   "noindex": false
+  },
+  "/nichos/fisioterapia/": {
+   "title": "Diseño web para clínicas de fisioterapia | VUELCOS",
+   "h1": [
+    "Una web de fisioterapia que responde a «me duele aquí»"
+   ],
+   "noindex": false
+  },
+  "/nichos/fontaneros/": {
+   "title": "Diseño web para fontaneros | VUELCOS",
+   "h1": [
+    "Una web de fontanería para quien tiene una fuga ahora"
+   ],
+   "noindex": false
+  },
+  "/nichos/gimnasios/": {
+   "title": "Diseño web para gimnasios y centros deportivos | VUELCOS",
+   "h1": [
+    "Una web de gimnasio que se entiende antes de entrar"
+   ],
+   "noindex": false
+  },
+  "/nichos/psicologos/": {
+   "title": "Diseño web para psicólogos y terapeutas | VUELCOS",
+   "h1": [
+    "Una web de terapia que invita sin presionar"
+   ],
+   "noindex": false
+  },
+  "/paginas-web/": {
+   "title": "Creación de páginas web para pequeños negocios | VUELCOS",
+   "h1": [
+    "Páginas web para pequeños negocios"
+   ],
+   "noindex": false
+  },
+  "/preguntas-frecuentes/": {
+   "title": "Preguntas frecuentes | VUELCOS",
+   "h1": [
+    "Antes de escribirnos"
+   ],
+   "noindex": false
+  },
+  "/privacidad/": {
+   "title": "Política de privacidad — VUELCOS",
+   "h1": [
+    "Política de privacidad"
+   ],
+   "noindex": true
+  },
+  "/que-hacemos/": {
+   "title": "Páginas web: qué hacemos y qué no | VUELCOS",
+   "h1": [
+    "Páginas web: qué hacemos y qué no"
+   ],
+   "noindex": false
+  },
+  "/sectores/abogados/": {
+   "title": "Diseño web para abogados y despachos | VUELCOS",
+   "h1": [
+    "Una web de despacho que explica sin prometer"
+   ],
+   "noindex": false
+  },
+  "/sectores/clinicas/": {
+   "title": "Diseño web para clínicas dentales y de salud | VUELCOS",
+   "h1": [
+    "Una clínica que se explica antes de que llamen"
+   ],
+   "noindex": false
+  },
+  "/sectores/estetica/": {
+   "title": "Diseño web para estética y peluquerías | VUELCOS",
+   "h1": [
+    "Tu local en imagen, y la cita a un toque"
+   ],
+   "noindex": false
+  },
+  "/sectores/hosteleria/": {
+   "title": "Diseño web para restaurantes y hoteles | VUELCOS",
+   "h1": [
+    "La web de quien decide dónde comer o dormir desde el móvil"
+   ],
+   "noindex": false
+  },
+  "/sectores/": {
+   "title": "Webs para abogados, clínicas, hostelería y más | VUELCOS",
+   "h1": [
+    "Ejemplos de web por sector"
+   ],
+   "noindex": false
+  },
+  "/sectores/inmobiliarias/": {
+   "title": "Diseño web para inmobiliarias | VUELCOS",
+   "h1": [
+    "Una web para captar propietarios, no solo para enseñar pisos"
+   ],
+   "noindex": false
+  },
+  "/sectores/reformas/": {
+   "title": "Diseño web para reformas, fontaneros y oficios | VUELCOS",
+   "h1": [
+    "Una web que enseña obras reales y facilita el presupuesto"
+   ],
+   "noindex": false
+  },
+  "/servicios/": {
+   "title": "Servicios web y precios | VUELCOS",
+   "h1": [
+    "Servicios de creación de webs y cuánto cuestan"
+   ],
+   "noindex": false
+  },
+  "/servicios/landing/": {
+   "title": "Landing page para tu oferta, desde 300 € | VUELCOS",
+   "h1": [
+    "Una página, un objetivo"
+   ],
+   "noindex": false
+  },
+  "/servicios/mantenimiento/": {
+   "title": "Mantenimiento web desde 25 €/mes | VUELCOS",
+   "h1": [
+    "Que la web no se quede parada"
+   ],
+   "noindex": false
+  },
+  "/servicios/reservas-y-citas/": {
+   "title": "Reservas y citas online para tu negocio | VUELCOS",
+   "h1": [
+    "Que reserven sin tener que escribirte"
+   ],
+   "noindex": false
+  },
+  "/servicios/textos-y-seo/": {
+   "title": "Textos, imágenes y SEO para tu web | VUELCOS",
+   "h1": [
+    "Contenido que dice algo de ti"
+   ],
+   "noindex": false
+  },
+  "/servicios/tienda-online/": {
+   "title": "Tienda online sencilla, desde 1.200 € | VUELCOS",
+   "h1": [
+    "Vender pocos productos, sin complicarte"
+   ],
+   "noindex": false
+  },
+  "/servicios/web-de-negocio/": {
+   "title": "Web de negocio profesional, desde 800 € | VUELCOS",
+   "h1": [
+    "La web que te presenta ante quien aún no te conoce"
+   ],
+   "noindex": false
+  },
+  "/solicitudes-de-presupuesto/": {
+   "title": "Solicitudes de presupuesto para reformas y oficios | VUELCOS",
+   "h1": [
+    "Solicitudes de presupuesto ordenadas y avisadas"
+   ],
+   "noindex": false
+  },
+  "/404.html": {
+   "title": "Página no encontrada | VUELCOS",
+   "h1": [
+    "Esta página no existe"
+   ],
+   "noindex": true
+  }
+ },
+ "problemas": [],
+ "textos_a_revisar": [
+  "/aviso-legal/: /garantiz/",
+  "/como-trabajamos/: /garantiz/",
+  "/nichos/psicologos/: /testimonio/",
+  "/preguntas-frecuentes/: /garantiz/",
+  "/que-hacemos/: /garantiz/",
+  "/servicios/textos-y-seo/: /garantiz/"
+ ]
+}

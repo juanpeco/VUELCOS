@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="VUELCOS: solicitudes de presupuesto ordenadas y avisadas">
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description><dc:creator>VUELCOS</dc:creator></rdf:Description></rdf:RDF></metadata>
+<rect width="1200" height="630" fill="#F8FAFC"/>
+<rect x="0" y="618" width="1200" height="12" fill="#DC2626"/>
+<g transform="translate(70 120) scale(0.85)">
+<path id="hilo" d="M363 80V150" fill="none" stroke="#64748B" stroke-width="2.4" stroke-linecap="round"/>
+<g id="vuelco" fill="#0F172A">
+<path id="v" transform="translate(0 0)" d="M0 0H23L35 68L47 0H70L46 100H24Z"/>
+<path id="u" transform="translate(78 0)" d="M0 0H22V68Q22 80 31 80Q40 80 40 68V0H62V70Q62 100 31 100Q0 100 0 70Z"/>
+<path id="e" transform="translate(148 0)" d="M0 0H50V20H22V39H46V59H22V80H50V100H0Z"/>
+<path id="l" transform="translate(206 0)" d="M0 0H22V80H48V100H0Z"/>
+<path id="c" transform="translate(262 0)" d="M62 36H40V30Q40 20 31 20Q22 20 22 30V70Q22 80 31 80Q40 80 40 70V64H62V70Q62 100 31 100Q0 100 0 70V30Q0 0 31 0Q62 0 62 30Z"/>
+<path id="o" transform="translate(332 0)" fill-rule="evenodd" d="M31 0Q62 0 62 30V70Q62 100 31 100Q0 100 0 70V30Q0 0 31 0ZM31 20Q40 20 40 30V70Q40 80 31 80Q22 80 22 70V30Q22 20 31 20Z"/>
+</g>
+<g id="s" transform="translate(354.268 191.082) rotate(12) translate(-31 -50)"><path d="M52 26C52 16 43 10 31 10C19 10 10 16 10 27C10 38 21 42 31 50C41 58 52 62 52 73C52 84 43 90 31 90C19 90 10 84 10 74" fill="none" stroke="#DC2626" stroke-width="20"/></g>
+<circle id="agujero" cx="363" cy="150" r="3.8" fill="#FFFFFF"/>
+</g>
+<g font-family="'Big Shoulders Display','Arial Narrow',Impact,sans-serif" font-weight="800" fill="#0F172A" font-size="72" letter-spacing="1">
+<text x="470" y="150">SOLICITUDES DE</text>
+<text x="470" y="222">PRESUPUESTO</text>
+<text x="470" y="294" fill="#DC2626">ORDENADAS Y AVISADAS</text>
+</g>
+<g font-family="'Schibsted Grotesk',Arial,sans-serif" fill="#475569" font-size="28">
+<text x="470" y="364">Formulario claro, aviso y registro ordenado</text>
+<text x="470" y="402">para reformas y oficios.</text>
+<text x="470" y="470" font-size="26" fill="#0F172A" font-weight="600">Alcance y precio por escrito antes de empezar.</text>
+</g>
+</svg>

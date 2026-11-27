@@ -1,0 +1,482 @@
+[
+ {
+  "prueba": "[/] paso 1 sin elegir tipo → error",
+  "ok": true,
+  "detalle": "Elige el tipo de proyecto que más se parezca."
+ },
+ {
+  "prueba": "[/] foco en el primer radio tras error",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] avanza al paso 2",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] paso 2 vacío → error",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] paso 2 con texto demasiado corto → error",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] bloque de descuentos visible para tipo web",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] avanza al paso 3",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] paso 3 sin nombre → error",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] paso 3 sin contacto → error",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] sin consentimiento → error exacto",
+  "ok": true,
+  "detalle": "Marca la casilla de la política de privacidad para poder enviar el mensaje."
+ },
+ {
+  "prueba": "[/] sin consentimiento no se envía nada",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] éxito simulado: \"Mensaje enviado\"",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] éxito: botón copiar oculto",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] asunto idéntico al actual",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] mensaje contiene «Tipo de proyecto: Tienda online sencilla»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] mensaje contiene «Empresa o actividad: Empresa de prueba»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] mensaje contiene «Para cuándo: »",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] mensaje contiene «Mi negocio y lo que necesito: »",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] mensaje contiene «Descuento que solicito: 20 % (pago del 100 % »",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] mensaje contiene «Nombre: Persona de prueba»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] mensaje contiene «Contacto: prueba@ejemplo.invalid»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] campo anti-bots (botcheck) vacío en el envío",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] clave de acceso presente (no se muestra aquí)",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] sin peticiones a terceros distintos de Web3Forms",
+  "ok": true,
+  "detalle": "[]"
+ },
+ {
+  "prueba": "[/] reiniciar vuelve al paso 1",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] tipo Solicitudes oculta descuentos",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] Solicitudes → descuento \"ninguno\"",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] teléfono sin correo: no se envía campo email",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] paso 1 sin elegir tipo → error",
+  "ok": true,
+  "detalle": "Elige el tipo de proyecto que más se parezca."
+ },
+ {
+  "prueba": "[/contacto/] foco en el primer radio tras error",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] avanza al paso 2",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] paso 2 vacío → error",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] paso 2 con texto demasiado corto → error",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] bloque de descuentos visible para tipo web",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] avanza al paso 3",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] paso 3 sin nombre → error",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] paso 3 sin contacto → error",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] sin consentimiento → error exacto",
+  "ok": true,
+  "detalle": "Marca la casilla de la política de privacidad para poder enviar el mensaje."
+ },
+ {
+  "prueba": "[/contacto/] sin consentimiento no se envía nada",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] éxito simulado: \"Mensaje enviado\"",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] éxito: botón copiar oculto",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] asunto idéntico al actual",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] mensaje contiene «Tipo de proyecto: Tienda online sencilla»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] mensaje contiene «Empresa o actividad: Empresa de prueba»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] mensaje contiene «Para cuándo: »",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] mensaje contiene «Mi negocio y lo que necesito: »",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] mensaje contiene «Descuento que solicito: 20 % (pago del 100 % »",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] mensaje contiene «Nombre: Persona de prueba»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] mensaje contiene «Contacto: prueba@ejemplo.invalid»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] campo anti-bots (botcheck) vacío en el envío",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] clave de acceso presente (no se muestra aquí)",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] sin peticiones a terceros distintos de Web3Forms",
+  "ok": true,
+  "detalle": "[]"
+ },
+ {
+  "prueba": "[/contacto/] reiniciar vuelve al paso 1",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] tipo Solicitudes oculta descuentos",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] Solicitudes → descuento \"ninguno\"",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] teléfono sin correo: no se envía campo email",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] paso 1 sin elegir tipo → error",
+  "ok": true,
+  "detalle": "Elige el tipo de proyecto que más se parezca."
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] foco en el primer radio tras error",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] avanza al paso 2",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] paso 2 vacío → error",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] paso 2 con texto demasiado corto → error",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] bloque de descuentos visible para tipo web",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] avanza al paso 3",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] paso 3 sin nombre → error",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] paso 3 sin contacto → error",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] sin consentimiento → error exacto",
+  "ok": true,
+  "detalle": "Marca la casilla de la política de privacidad para poder enviar el mensaje."
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] sin consentimiento no se envía nada",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] éxito simulado: \"Mensaje enviado\"",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] éxito: botón copiar oculto",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] asunto idéntico al actual",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] mensaje contiene «Tipo de proyecto: Tienda online sencilla»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] mensaje contiene «Empresa o actividad: Empresa de prueba»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] mensaje contiene «Para cuándo: »",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] mensaje contiene «Mi negocio y lo que necesito: »",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] mensaje contiene «Descuento que solicito: 20 % (pago del 100 % »",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] mensaje contiene «Nombre: Persona de prueba»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] mensaje contiene «Contacto: prueba@ejemplo.invalid»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] campo anti-bots (botcheck) vacío en el envío",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] clave de acceso presente (no se muestra aquí)",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] sin peticiones a terceros distintos de Web3Forms",
+  "ok": true,
+  "detalle": "[]"
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] reiniciar vuelve al paso 1",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] tipo Solicitudes oculta descuentos",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] Solicitudes → descuento \"ninguno\"",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] teléfono sin correo: no se envía campo email",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "honeypot marcado → no se envía",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "fallo simulado: mensaje de error y botón copiar visible",
+  "ok": true,
+  "detalle": "No se ha podido enviar el mensaje. Copia el texto y escríbenos a vuelcos@juanpeco.com."
+ },
+ {
+  "prueba": "teclado: flechas cambian la opción",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "teclado: el foco llega a los controles siguientes",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "teclado: Enter en \"Siguiente\" avanza",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "móvil: botón de menú visible y nav oculta",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "móvil: menú se abre (aria-expanded=true)",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "móvil: Escape cierra el menú y devuelve el foco",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "móvil: enlace del menú navega",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "sin JS: menú de navegación visible",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "sin JS: aviso con correo alternativo visible",
+  "ok": true,
+  "detalle": "Este formulario necesita JavaScript. Sin él, puedes escribirnos a vuelcos@juanpe"
+ },
+ {
+  "prueba": "sin JS: el contenido principal se lee",
+  "ok": true,
+  "detalle": ""
+ }
+]
