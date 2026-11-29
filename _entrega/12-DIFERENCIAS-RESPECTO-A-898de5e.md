@@ -2,7 +2,7 @@
 
 Rama de trabajo: `v3-reconstruccion` (local, creada desde `898de5e`). `main` y el commit de producción **no se han tocado**.
 
-Totales (sin `_entrega/`): 70 files changed, 5084 insertions(+), 2164 deletions(-).
+Totales (sin `_entrega/`): 61 files changed, 5105 insertions(+), 2164 deletions(-).
 
 Para verlas completas:
     git diff 898de5e..v3-reconstruccion -- . ':(exclude)_entrega'

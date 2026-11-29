@@ -1,20 +1,10 @@
 # 11 · Archivos modificados y añadidos (respecto a `898de5e`)
 
-Resumen: **41 modificados, 29 añadidos, 0 borrados/renombrados**, sin contar `_entrega/` (informes, capturas y pruebas, que tampoco se publican).
+Resumen: **42 modificados, 19 añadidos, 0 borrados/renombrados**, sin contar `_entrega/` (informes, capturas y pruebas, que tampoco se publican). No se versionan `__pycache__/` ni `*.pyc`.
 Los archivos HTML, `sitemap.xml`, `robots.txt`, `favicon.svg`, `og-image.png` y `assets/style.css` son **generados** por `_generador/build.sh`; el código fuente real está en `_generador/`.
 
 ## Añadidos
-**_generador** (21)
-- `_generador/__pycache__/common.cpython-313.pyc`
-- `_generador/__pycache__/content.cpython-313.pyc`
-- `_generador/__pycache__/content2.cpython-313.pyc`
-- `_generador/__pycache__/content3.cpython-313.pyc`
-- `_generador/__pycache__/fotos_alt.cpython-313.pyc`
-- `_generador/__pycache__/gen.cpython-313.pyc`
-- `_generador/__pycache__/legacy_pages.cpython-313.pyc`
-- `_generador/__pycache__/legal.cpython-313.pyc`
-- `_generador/__pycache__/pages_new.cpython-313.pyc`
-- `_generador/__pycache__/scenes.cpython-313.pyc`
+**_generador** (11)
 - `_generador/common.py`
 - `_generador/css/base.css`
 - `_generador/css/extra.css`
@@ -48,8 +38,9 @@ Los archivos HTML, `sitemap.xml`, `robots.txt`, `favicon.svg`, `og-image.png` y 
 - `solicitudes-de-presupuesto/index.html`
 
 ## Modificados
-**(raíz)** (8)
+**(raíz)** (9)
 - `.assetsignore`
+- `.gitignore`
 - `404.html`
 - `LEEME-SEO.md`
 - `favicon.svg`
