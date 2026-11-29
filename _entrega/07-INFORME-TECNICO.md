@@ -34,7 +34,8 @@ Identidad conservada: navy, rojo, papel frío, Big Shoulders Display + Schibsted
 | Enlaces internos y anclas | 0 rotos |
 | SEO estático | 0 incidencias (informe 08) |
 | Accesibilidad automática (axe) | 0 infracciones (informe 09) |
-| Formulario, menú móvil, teclado, sin JS | 96/96 (informe 10) |
+| Formulario (incluida la validación de correo y teléfono), menú móvil, teclado, sin JS | 165/165 (informe 10) |
+| Construcción en un directorio alternativo (`VUELCOS_OUT`) | Idéntica a la de la raíz (`pruebas/build-alternativo.sh`) |
 | Revisión visual de capturas | Portada y las 4-5 páginas nuevas en escritorio y móvil, más servicios y hubs; **las 14 páginas de sectores y nichos no se revisaron una a una**: se comprobaron por los controles automáticos y una muestra |
 
 ## Revisión de contenido (encargo §16)

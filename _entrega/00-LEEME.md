@@ -26,3 +26,7 @@ La web está en la rama local `v3-reconstruccion` (raíz del repositorio). Estos
 - El envío real del formulario **no se ha probado** (solo simulación). Hay que probarlo tras publicar.
 - Datos legales: siguen siendo borrador (informe 13).
 - No se ha medido con Lighthouse ni con lectores de pantalla reales.
+
+## Correcciones posteriores a la revisión
+- Validación del contacto: solo correos o teléfonos con forma válida (informe 10).
+- Generador: `__pycache__` y `*.pyc` fuera de Git y de `.gitignore`; la construcción en un directorio alternativo copia por sí sola las imágenes e iconos que necesita y está probada.

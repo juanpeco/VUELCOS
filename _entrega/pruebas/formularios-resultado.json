@@ -45,6 +45,121 @@
   "detalle": ""
  },
  {
+  "prueba": "[/] contacto inválido rechazado: «hola»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contacto inválido rechazado: «12345»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contacto inválido rechazado: «123456»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contacto inválido rechazado: «abc@»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contacto inválido rechazado: «a@b»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contacto inválido rechazado: «a@b.»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contacto inválido rechazado: «@dominio.es»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contacto inválido rechazado: «nombre@dominio»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contacto inválido rechazado: «nombre@dominio.c»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contacto inválido rechazado: «nombre @dominio.es»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contacto inválido rechazado: «600 00 0»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contacto inválido rechazado: «+++»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contacto inválido rechazado: «600000000x»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contacto inválido rechazado: «60000000a0»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contacto inválido rechazado: «1234567890123456»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contactos inválidos no envían nada",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contacto válido aceptado: «nombre@dominio.es»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contacto válido aceptado: «nombre.apellido+x@sub.dominio.com»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contacto válido aceptado: «600 000 000»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contacto válido aceptado: «+34 600-000-000»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contacto válido aceptado: «(91) 123 45 67»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contacto válido aceptado: «912.345.678»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/] contacto con espacios alrededor se recorta y se acepta",
+  "ok": true,
+  "detalle": ""
+ },
+ {
   "prueba": "[/] sin consentimiento → error exacto",
   "ok": true,
   "detalle": "Marca la casilla de la política de privacidad para poder enviar el mensaje."
@@ -185,6 +300,121 @@
   "detalle": ""
  },
  {
+  "prueba": "[/contacto/] contacto inválido rechazado: «hola»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contacto inválido rechazado: «12345»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contacto inválido rechazado: «123456»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contacto inválido rechazado: «abc@»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contacto inválido rechazado: «a@b»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contacto inválido rechazado: «a@b.»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contacto inválido rechazado: «@dominio.es»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contacto inválido rechazado: «nombre@dominio»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contacto inválido rechazado: «nombre@dominio.c»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contacto inválido rechazado: «nombre @dominio.es»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contacto inválido rechazado: «600 00 0»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contacto inválido rechazado: «+++»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contacto inválido rechazado: «600000000x»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contacto inválido rechazado: «60000000a0»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contacto inválido rechazado: «1234567890123456»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contactos inválidos no envían nada",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contacto válido aceptado: «nombre@dominio.es»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contacto válido aceptado: «nombre.apellido+x@sub.dominio.com»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contacto válido aceptado: «600 000 000»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contacto válido aceptado: «+34 600-000-000»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contacto válido aceptado: «(91) 123 45 67»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contacto válido aceptado: «912.345.678»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/contacto/] contacto con espacios alrededor se recorta y se acepta",
+  "ok": true,
+  "detalle": ""
+ },
+ {
   "prueba": "[/contacto/] sin consentimiento → error exacto",
   "ok": true,
   "detalle": "Marca la casilla de la política de privacidad para poder enviar el mensaje."
@@ -321,6 +551,121 @@
  },
  {
   "prueba": "[/solicitudes-de-presupuesto/] paso 3 sin contacto → error",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto inválido rechazado: «hola»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto inválido rechazado: «12345»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto inválido rechazado: «123456»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto inválido rechazado: «abc@»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto inválido rechazado: «a@b»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto inválido rechazado: «a@b.»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto inválido rechazado: «@dominio.es»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto inválido rechazado: «nombre@dominio»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto inválido rechazado: «nombre@dominio.c»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto inválido rechazado: «nombre @dominio.es»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto inválido rechazado: «600 00 0»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto inválido rechazado: «+++»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto inválido rechazado: «600000000x»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto inválido rechazado: «60000000a0»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto inválido rechazado: «1234567890123456»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contactos inválidos no envían nada",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto válido aceptado: «nombre@dominio.es»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto válido aceptado: «nombre.apellido+x@sub.dominio.com»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto válido aceptado: «600 000 000»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto válido aceptado: «+34 600-000-000»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto válido aceptado: «(91) 123 45 67»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto válido aceptado: «912.345.678»",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "[/solicitudes-de-presupuesto/] contacto con espacios alrededor se recorta y se acepta",
   "ok": true,
   "detalle": ""
  },

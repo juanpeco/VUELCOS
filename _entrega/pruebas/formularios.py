@@ -38,6 +38,19 @@ with sync_playwright() as pw:
         pg.click('#next'); ok(tag + 'avanza al paso 3', pg.is_visible('#nombre'))
         pg.click('#next'); ok(tag + 'paso 3 sin nombre → error', 'Escribe tu nombre' in err(pg, 3))
         pg.fill('#nombre', 'Persona de prueba'); pg.click('#next'); ok(tag + 'paso 3 sin contacto → error', 'correo o un teléfono' in err(pg, 3))
+        MALOS = ['hola', '12345', '123456', 'abc@', 'a@b', 'a@b.', '@dominio.es', 'nombre@dominio', 'nombre@dominio.c', 'nombre @dominio.es', '600 00 0', '+++', '600000000x', '60000000a0', '1234567890123456']
+        BUENOS = ['nombre@dominio.es', 'nombre.apellido+x@sub.dominio.com', '600 000 000', '+34 600-000-000', '(91) 123 45 67', '912.345.678']
+        pg.check('#consent')
+        for m in MALOS:
+            pg.fill('#dato', m); pg.click('#next')
+            ok(tag + f'contacto inválido rechazado: «{m}»', 'correo válido' in err(pg, 3) and pg.get_attribute('#dato', 'aria-invalid') == 'true' and not pg.is_visible('#result'))
+        ok(tag + 'contactos inválidos no envían nada', len(captured) == n_before)
+        pg.uncheck('#consent')
+        for g in BUENOS:
+            pg.fill('#dato', g); pg.click('#next')
+            ok(tag + f'contacto válido aceptado: «{g}»', 'correo válido' not in err(pg, 3))
+        pg.fill('#dato', '  prueba@ejemplo.invalid  '); pg.click('#next')
+        ok(tag + 'contacto con espacios alrededor se recorta y se acepta', 'correo válido' not in err(pg, 3))
         pg.fill('#dato', 'prueba@ejemplo.invalid'); pg.click('#next')
         ok(tag + 'sin consentimiento → error exacto', err(pg, 3) == 'Marca la casilla de la política de privacidad para poder enviar el mensaje.', err(pg, 3))
         ok(tag + 'sin consentimiento no se envía nada', len(captured) == n_before)

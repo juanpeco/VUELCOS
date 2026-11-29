@@ -5,7 +5,13 @@ from common import *
 import legal, pages_new, legacy_pages
 from pages_new import URLS
 
+ROOT = os.path.dirname(BASE)   # raíz del repositorio: aquí viven las imágenes y los iconos fuente
 os.makedirs(f'{OUT}/assets/fonts', exist_ok=True)
+if os.path.abspath(OUT) != os.path.abspath(ROOT):
+    # Construcción en un directorio alternativo: se copian los recursos estáticos que no genera el script
+    shutil.copytree(f'{ROOT}/assets/img', f'{OUT}/assets/img', dirs_exist_ok=True)
+    for f in ('favicon.ico', 'icon-192.png', 'apple-touch-icon.png'):
+        shutil.copy(f'{ROOT}/{f}', f'{OUT}/{f}')
 
 # ---------- recursos: CSS, JS y tipografías propias ----------
 FF = ''.join(f"@font-face{{font-family:'{fam}';font-weight:{w};font-display:swap;src:url(/assets/fonts/{fn}-latin-{w}-normal.woff2) format('woff2')}}"
@@ -21,7 +27,7 @@ for f in glob.glob(os.path.join(BASE, 'fonts', '*.woff2')):
 # ---------- miniatura de la imagen de la portada (aligera la descarga) ----------
 from PIL import Image
 os.makedirs(f'{OUT}/assets/img/t', exist_ok=True)
-Image.open(f'{OUT}/assets/img/web-de-negocio.jpg').resize((800, 600), Image.LANCZOS).save(f'{OUT}/assets/img/t/web-de-negocio.jpg', quality=78, optimize=True, progressive=True)
+Image.open(f'{ROOT}/assets/img/web-de-negocio.jpg').resize((800, 600), Image.LANCZOS).save(f'{OUT}/assets/img/t/web-de-negocio.jpg', quality=78, optimize=True, progressive=True)
 
 # ---------- páginas ----------
 pages_new.build_all()

@@ -23,6 +23,9 @@
     back.hidden = i === 0;
     next.textContent = i === 2 ? "Enviar solicitud" : "Siguiente";
   }
+  // Contacto válido: correo con forma usuario@dominio.tld, o teléfono de 9 a 15 cifras (admite +, espacios, puntos, guiones y paréntesis).
+  function esCorreo(v) { return /^[^@\s]+@[^@\s.]+(\.[^@\s.]+)*\.[^@\s.]{2,}$/.test(v); }
+  function esTelefono(v) { if (!/^\+?[\d\s().-]+$/.test(v)) return false; var n = v.replace(/\D/g, "").length; return n >= 9 && n <= 15; }
   function val(id) { return (document.getElementById(id).value || "").trim(); }
   function setErr(n, t, field) {
     document.getElementById("err" + n).textContent = t;
@@ -42,7 +45,9 @@
       return setErr(2, okd ? "" : "Escribe al menos una frase sobre tu negocio y lo que necesitas.", okd ? null : document.getElementById("detalle"));
     }
     if (!val("nombre")) return setErr(3, "Escribe tu nombre.", document.getElementById("nombre"));
-    return setErr(3, val("dato") ? "" : "Indica un correo o un teléfono para responderte.", val("dato") ? null : document.getElementById("dato"));
+    if (!val("dato")) return setErr(3, "Indica un correo o un teléfono para responderte.", document.getElementById("dato"));
+    var c = val("dato"), okc = esCorreo(c) || esTelefono(c);
+    return setErr(3, okc ? "" : "Escribe un correo válido (nombre@dominio.es) o un teléfono de 9 a 15 cifras.", okc ? null : document.getElementById("dato"));
   }
 
   var DTO_FIN = new Date("2027-04-01T00:00:00+02:00");
@@ -77,7 +82,7 @@
     if (!document.getElementById("consent").checked) { setErr(3, "Marca la casilla de la política de privacidad para poder enviar el mensaje.", document.getElementById("consent")); return; }
     if (document.getElementById("botcheck").checked) return;
     var payload = { access_key: WF_KEY, subject: "Nuevo contacto desde la web VUELCOS", from_name: "Web VUELCOS", name: val("nombre"), message: txt, botcheck: "" };
-    if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val("dato"))) payload.email = val("dato");
+    if (esCorreo(val("dato"))) payload.email = val("dato");
     next.disabled = true; next.textContent = "Enviando…";
     var done = function (ok) {
       next.disabled = false;
