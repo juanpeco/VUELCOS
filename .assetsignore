@@ -3,6 +3,11 @@ wrangler.jsonc
 .gitignore
 .assetsignore
 _generador
-.git
+_comics
+worker
+package.json
+package-lock.json
 node_modules
+.git
 .wrangler
+.dev.vars

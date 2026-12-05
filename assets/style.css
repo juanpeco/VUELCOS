@@ -242,3 +242,6 @@ section:not(.band) .price b{color:var(--ink)}
 @media (max-width:900px){.lists{grid-template-columns:1fr}}
 
 .band .step p{color:#cbd5e1}footer .fh{margin:0 0 12px;font:700 13px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--paper)}
+/* Enlace a cómics visible también en móvil */
+.nav a.nav-comics{font-weight:700;color:var(--ink)}
+@media (max-width:900px){.nav a.nav-comics{display:inline-flex!important;align-items:center;min-height:42px;padding:0 14px;border:2px solid var(--ink);border-radius:3px;font-size:14px}}

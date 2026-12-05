@@ -1,11 +1,24 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "vuelcos",
+  "main": "worker/src/index.js",
   "compatibility_date": "2026-11-23",
   "observability": { "enabled": true },
   "preview_urls": false,
   "assets": {
     "directory": ".",
-    "not_found_handling": "404-page"
-  }
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    // Solo estas rutas pasan por el Worker; el resto sigue sirviéndose como estático.
+    "run_worker_first": ["/api/*", "/admin", "/admin/*"]
+  },
+  // ANTES DE PUBLICAR esta rama: crear D1 y R2 en tu cuenta y poner aquí el id real (ver worker/LEEME-PEDIDOS.md).
+  "d1_databases": [
+    { "binding": "DB", "database_name": "vuelcos-comics", "database_id": "REEMPLAZAR-CON-EL-ID-REAL", "migrations_dir": "worker/migrations" }
+  ],
+  "r2_buckets": [
+    { "binding": "FOTOS", "bucket_name": "vuelcos-comics-fotos" }
+  ],
+  "triggers": { "crons": ["17 3 * * *"] }
+  // Secretos (NO van aquí): ADMIN_PASSWORD, SALT, y opcionales RESEND_API_KEY, MAIL_FROM, OWNER_EMAIL, TURNSTILE_SECRET.
 }

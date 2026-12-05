@@ -1,0 +1,35 @@
+{
+  "_nota": "Configuración única del servicio. Cambia aquí precios, límites y estados y vuelve a ejecutar _comics/build.py (la web) y a desplegar (el Worker lee este mismo fichero).",
+  "version_textos_legales": "borrador-2026-12",
+  "precios_son_de_prueba": true,
+  "moneda": "€",
+  "contacto": { "email": "vuelcos@juanpeco.com", "whatsapp": "" },
+  "productos": [
+    { "id": "express", "nombre": "Aventura Express", "vinetas": "4", "protagonistas_max": 2, "precio": "14,90",
+      "incluye": ["4 viñetas", "Hasta 2 protagonistas", "Historia corta", "Portada sencilla", "PDF digital"] },
+    { "id": "gran", "nombre": "Gran Aventura", "vinetas": "8", "protagonistas_max": 3, "precio": "24,90", "destacado": true,
+      "incluye": ["8 viñetas", "Hasta 3 protagonistas", "Historia personalizada", "Portada personalizada", "PDF digital"] },
+    { "id": "coleccion", "nombre": "Mi Gran Colección", "vinetas": "12-16", "protagonistas_max": 4, "precio": "39,90",
+      "incluye": ["12-16 viñetas", "Hasta 4 protagonistas", "Historia más elaborada", "Portada personalizada", "PDF preparado para impresión"] }
+  ],
+  "estilos": ["Cómic infantil", "Superhéroes", "Manga", "Aventuras cinematográficas", "Fantasía", "Caricatura", "Ilustración semirrealista", "Otro estilo"],
+  "estados": ["Recibido", "En revisión", "Presupuesto enviado", "Pendiente de pago", "En producción", "Pendiente de aprobación", "Finalizado", "Entregado"],
+  "limites": {
+    "fotos_por_protagonista": 5,
+    "fotos_referencia_estilo": 4,
+    "max_bytes_por_foto": 12000000,
+    "max_bytes_total": 60000000,
+    "max_escenas": 24,
+    "max_protagonistas": 4,
+    "max_texto_corto": 200,
+    "max_texto_largo": 6000,
+    "pedidos_por_hora_y_persona": 4,
+    "segundos_minimos_formulario": 10
+  },
+  "conservacion": {
+    "_nota": "PROPUESTA pendiente de validar con el gestor/abogado. Se aplica con el cron diario del Worker.",
+    "dias_borrar_fotos_tras_entrega": 60,
+    "dias_borrar_pedido_abandonado": 90,
+    "dias_borrar_pedido_entregado": 730
+  }
+}
