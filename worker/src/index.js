@@ -56,6 +56,10 @@ async function limite(env, clave, max, ventanaS) {
   await env.DB.prepare("UPDATE limites SET n = n + 1 WHERE clave = ?").bind(clave).run();
   return true;
 }
+async function contar(env, clave, ventanaS) {
+  const fila = await env.DB.prepare("SELECT n, ts FROM limites WHERE clave = ?").bind(clave).first();
+  return fila && Math.floor(Date.now() / 1000) - fila.ts <= ventanaS ? fila.n : 0;
+}
 async function evento(env, pedido, quien, ev, detalle = "") {
   await env.DB.prepare("INSERT INTO eventos (pedido_id, ts, quien, evento, detalle) VALUES (?, ?, ?, ?, ?)").bind(pedido, ahora(), quien, ev, String(detalle).slice(0, 500)).run();
 }
@@ -129,7 +133,8 @@ async function crearPedido(req, env) {
   if (!(seg >= L.segundos_minimos_formulario)) return json({ ok: false, error: "Has enviado el formulario demasiado rápido. Inténtalo de nuevo." }, 429);
   const ip = req.headers.get("cf-connecting-ip") || "local";
   const iph = (await sha256(`${env.SALT || "sin-sal"}|${ip}`)).slice(0, 32);
-  if (!(await limite(env, `ped:${iph}`, L.pedidos_por_hora_y_persona, 3600))) return json({ ok: false, error: "Has enviado varios encargos seguidos. Prueba de nuevo más tarde o escríbenos por correo." }, 429);
+  if (!(await limite(env, `int:${iph}`, L.intentos_por_hora_y_persona, 3600))) return json({ ok: false, error: "Demasiados intentos seguidos. Prueba de nuevo más tarde o escríbenos por correo." }, 429);
+  if (await contar(env, `ped:${iph}`, 3600) >= L.pedidos_por_hora_y_persona) return json({ ok: false, error: "Has enviado varios encargos seguidos. Prueba de nuevo más tarde o escríbenos por correo." }, 429);
   if (!(await verificarTurnstile(env, fd.get("cf-turnstile-response"), ip))) return json({ ok: false, error: "No hemos podido verificar que eres una persona. Recarga la página e inténtalo de nuevo." }, 400);
 
   let datos;
@@ -163,7 +168,7 @@ async function crearPedido(req, env) {
   // Lectura y comprobación del contenido real de cada imagen
   const listos = [];
   for (const a of archivos) {
-    const bytes = new Uint8Array(await a.file.arrayBuffer());
+    const bytes = new Uint8Array(await a.file.slice(0, 16).arrayBuffer());
     const t = tipoImagen(bytes);
     if (!t) return json({ ok: false, error: `«${clip(a.file.name, 60)}» no es una imagen JPG, PNG, WebP o HEIC válida.` }, 400);
     listos.push({ ...a, bytes, t });
@@ -175,7 +180,7 @@ async function crearPedido(req, env) {
     for (const a of listos) {
       const fid = crypto.randomUUID();
       const clave = `pedidos/${id}/${fid}.${a.t.ext}`;
-      await env.FOTOS.put(clave, a.bytes, { httpMetadata: { contentType: a.t.mime }, customMetadata: { pedido: id } });
+      await env.FOTOS.put(clave, a.file, { httpMetadata: { contentType: a.t.mime }, customMetadata: { pedido: id } });
       subidas.push({ fid, clave, a });
     }
     const t = ahora();
@@ -186,7 +191,7 @@ async function crearPedido(req, env) {
         v.estilo, v.estiloOtro, v.hayMenores ? 1 : 0, consentimientos, JSON.stringify(v.protagonistas), JSON.stringify(v.escenas), iph).run();
     for (const s of subidas) {
       await env.DB.prepare("INSERT INTO archivos (id, pedido_id, rol, prota_idx, clave_r2, nombre_original, tipo, bytes, creado) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)")
-        .bind(s.fid, id, s.a.rol, s.a.idx, s.clave, clip(s.a.file.name, 120), s.a.t.mime, s.a.bytes.length, t).run();
+        .bind(s.fid, id, s.a.rol, s.a.idx, s.clave, clip(s.a.file.name, 120), s.a.t.mime, s.a.file.size, t).run();
     }
     await evento(env, id, "cliente", "pedido_recibido", `${listos.length} imágenes`);
   } catch (err) {
@@ -198,6 +203,7 @@ async function crearPedido(req, env) {
     return json({ ok: false, error: "No hemos podido guardar el encargo. Inténtalo de nuevo o escríbenos por correo." }, 500);
   }
 
+  await limite(env, `ped:${iph}`, 1e9, 3600); // cuenta solo los pedidos guardados
   // Correos (si hay proveedor configurado). El pedido ya está guardado pase lo que pase.
   const prodN = v.prod.nombre;
   const okCli = await enviarCorreo(env, { to: v.cliente.email, replyTo: env.OWNER_EMAIL, subject: `Hemos recibido tu encargo ${id}`,
@@ -233,7 +239,7 @@ async function admin(req, env, url) {
   if (a.r) return a.r;
   const p = url.pathname.replace(/\/+$/, "");
   if (req.method === "GET" && (p === "/admin")) {
-    return new Response(ADMIN_HTML(ESTADOS), { headers: { ...cabAdmin, "content-type": "text/html; charset=utf-8",
+    return new Response(ADMIN_HTML(ESTADOS, Object.fromEntries(CFG.productos.map((q) => [q.id, q.nombre]))), { headers: { ...cabAdmin, "content-type": "text/html; charset=utf-8",
       "content-security-policy": "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' blob:; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'" } });
   }
   // Foto: solo con sesión de admin, nunca enlaces públicos

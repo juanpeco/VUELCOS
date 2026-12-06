@@ -17,13 +17,14 @@
   "limites": {
     "fotos_por_protagonista": 5,
     "fotos_referencia_estilo": 4,
-    "max_bytes_por_foto": 12000000,
-    "max_bytes_total": 60000000,
+    "max_bytes_por_foto": 10000000,
+    "max_bytes_total": 40000000,
     "max_escenas": 24,
     "max_protagonistas": 4,
     "max_texto_corto": 200,
     "max_texto_largo": 6000,
     "pedidos_por_hora_y_persona": 4,
+    "intentos_por_hora_y_persona": 20,
     "segundos_minimos_formulario": 10
   },
   "conservacion": {

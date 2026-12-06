@@ -131,9 +131,7 @@ land_desc = 'Crea un cómic personalizado con tus fotografías: tú cuentas la h
 land_ld = {"@context": "https://schema.org", "@graph": [
     {"@type": "WebPage", "@id": f"{D}/comics-personalizados/", "url": f"{D}/comics-personalizados/", "name": land_title, "description": land_desc, "inLanguage": "es", "isPartOf": {"@id": f"{D}/#web"}},
     {"@type": "Service", "name": "Cómics personalizados con fotografías", "serviceType": "Cómic personalizado", "provider": {"@id": f"{D}/#org"}, "areaServed": "ES",
-     "description": "Cómic ilustrado a partir de las fotografías y la historia del cliente, entregado en PDF.",
-     "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Modalidades de cómic personalizado", "itemListElement": [
-        {"@type": "Offer", "name": p['nombre'], "description": ', '.join(p['incluye']), "price": p['precio'].replace(',', '.'), "priceCurrency": "EUR"} for p in P]}},
+     "description": "Cómic ilustrado a partir de las fotografías y la historia del cliente, entregado en PDF."},
     {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]},
     bc_ld([("Inicio", "/"), ("Cómics personalizados", "/comics-personalizados/")])]}
 collage = (f'<div class="collage" role="img" aria-label="Viñetas de ejemplo de cómics personalizados: dinosaurios, superhéroes, fantasía y mascotas">'

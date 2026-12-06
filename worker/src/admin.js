@@ -1,6 +1,6 @@
 // Panel de administración de pedidos (una sola página, sin dependencias externas).
 // Todo el contenido de clientes se pinta con textContent: nunca se interpreta como HTML.
-export const ADMIN_HTML = (estados) => `<!doctype html>
+export const ADMIN_HTML = (estados, productos) => `<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>Pedidos · VUELCOS COMICS</title>
 <style>
@@ -26,7 +26,7 @@ textarea{width:100%;min-height:90px;padding:8px;border:1px solid var(--line);bor
 <header><h1>Pedidos · VUELCOS COMICS</h1><label>Estado <select id="f"><option value="">Todos</option>${estados.map((e) => `<option>${e}</option>`).join("")}</select></label><button class="btn" id="rec">Actualizar</button></header>
 <main><div id="lista" aria-label="Lista de pedidos"></div><div id="det"><p>Elige un pedido de la lista.</p></div></main>
 <script>
-const H={"X-Vuelcos-Admin":"1"};const ESTADOS=${JSON.stringify(estados)};
+const H={"X-Vuelcos-Admin":"1"};const ESTADOS=${JSON.stringify(estados)};const PROD=${JSON.stringify(productos)};
 const $=(s)=>document.querySelector(s);
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
 async function api(u,o={}){const r=await fetch(u,{...o,headers:{...H,...(o.body?{"Content-Type":"application/json"}:{})}});return r.json()}
@@ -34,7 +34,7 @@ const fecha=(s)=>new Date(s).toLocaleString("es-ES");
 async function lista(){const f=$("#f").value;const j=await api("/admin/api/pedidos"+(f?"?estado="+encodeURIComponent(f):""));const L=$("#lista");L.replaceChildren();
  if(!j.pedidos.length){L.append(el("p","card","No hay pedidos."));return}
  for(const p of j.pedidos){const b=el("button","fila");b.dataset.id=p.id;const t=el("b",null,p.id);const g=el("span","tag",p.estado);t.append(g);if(p.menores)t.append(el("span","tag m","menores"));
-  b.append(t,el("small",null,p.nombre+" · "+p.producto+" · "+fecha(p.creado)));b.onclick=()=>abrir(p.id);L.append(b)}}
+  b.append(t,el("small",null,p.nombre+" · "+(PROD[p.producto]||p.producto)+" · "+fecha(p.creado)));b.onclick=()=>abrir(p.id);L.append(b)}}
 function dl(par){const d=el("dl","card");for(const [k,v] of par){if(v===null||v===undefined||v==="")continue;d.append(el("dt",null,k),el("dd",null,String(v)))}return d}
 async function abrir(id){document.querySelectorAll(".fila").forEach(x=>x.classList.toggle("on",x.dataset.id===id));
  const j=await api("/admin/api/pedidos/"+id);const D=$("#det");D.replaceChildren();if(!j.ok){D.append(el("p",null,"No encontrado"));return}
